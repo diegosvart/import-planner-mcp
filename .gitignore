@@ -1,0 +1,6 @@
+# Claude Code local settings (may contain tokens)
+.claude/
+
+# Archivos temporales de Office
+~$*.xlsx
+~$*.csv
